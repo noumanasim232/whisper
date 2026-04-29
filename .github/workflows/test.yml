@@ -71,7 +71,7 @@ jobs:
             pytorch-version: 2.5.1
             numpy-requirement: "'numpy'"
     steps:
-      - uses: conda-incubator/setup-miniconda@v3
+      - uses: conda-incubator/setup-miniconda@v4
       - run: conda install -n test ffmpeg python=${{ matrix.python-version }}
       - uses: actions/checkout@v6
       - run: echo "$CONDA/envs/test/bin" >> $GITHUB_PATH
